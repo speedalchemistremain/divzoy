@@ -1,0 +1,15 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+"""
+Render the BTC tutorial panels from the Bybit runner log in DN_LOG.
+"""
+
+import sys
+from pathlib import Path
+
+OUT = Path(__file__).resolve().parent
+sys.path.insert(0, str(OUT.parent))
+
+from delta_neutral_panels import render_panels
+
+if __name__ == "__main__":
+    render_panels(OUT, "BYBIT", "BTC", "USDT")

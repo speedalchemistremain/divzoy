@@ -1,0 +1,10 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+- repo: local
+  hooks:
+    - id: taplo-format
+      name: taplo-format
+      entry: taplo format
+      language: rust
+      types: [toml]
+      additional_dependencies:
+        - cli:taplo-cli:0.10.0
